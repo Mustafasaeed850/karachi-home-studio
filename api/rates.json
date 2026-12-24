@@ -1,0 +1,66 @@
+{
+  "note": "Rs per sq ft of covered area, low and high. Leaves out land, design fees and approvals.",
+  "as_of": "July to September 2026",
+  "sources": [
+    {"name": "Zell", "url": "https://www.zell.pk/guides/house-construction-cost-karachi"},
+    {"name": "Elite Construction", "url": "https://eliteconstruction.com.pk/house-construction-cost-per-square-foot-karachi"}
+  ],
+  "finishes": {
+    "standard": {"grey": [2700, 3100], "finishing": [3300, 4200]},
+    "premium": {"grey": [3100, 3500], "finishing": [4500, 6000]},
+    "luxury": {"grey": [3500, 4000], "finishing": [6500, 9000]}
+  },
+  "commercial": {
+    "as_of": "May 2026",
+    "sources": [{"name": "NF Sons", "url": "https://nfsons.com/blog/commercial-construction-karachi"}],
+    "finishes": {"standard": [6000, 9000], "premium": [8000, 12000], "luxury": [13000, 20000]}
+  },
+  "materials_as_of": "November to December 2026",
+  "materials": [
+    {"name": "Steel", "unit": "kg", "per_sqft": 3.3, "price": 260},
+    {"name": "Sand", "unit": "cft", "per_sqft": 1.6, "price": 82},
+    {"name": "Crush", "unit": "cft", "per_sqft": 1.2, "price": 93}
+  ],
+  "cement": {
+    "note": "Rs per 50 kg bag. Ordinary is the Karachi price. Sulphate-resistant costs Rs 70 to 110 more, blended about Rs 35 less.",
+    "bags_per_sqft": 0.40,
+    "prices": {"opc": 1515, "src": 1605, "blended": 1480, "white": 2750},
+    "uses": {"foundation_cement": 0.15, "structure_cement": 0.80, "tile_cement": 0.05},
+    "sources": [
+      {"name": "Checkprice", "url": "https://checkprice.pk/today-cement-rate-in-pakistan/"},
+      {"name": "Wooden Box Trading", "url": "https://woodenboxtrading.com/cement-price-in-pakistan-2026-complete-brand-by-brand-guide/"}
+    ]
+  },
+  "walls": {
+    "note": "Pieces per sq ft of wall, 5% waste not included. A null price means we found no Karachi price we trust.",
+    "solid_block": {"unit": "blocks", "outer": 1.125, "inner": 1.125, "price": 82},
+    "hollow_block": {"unit": "blocks", "outer": 1.125, "inner": 1.125, "price": null},
+    "brick": {"unit": "bricks", "outer": 10, "inner": 5, "price": 18},
+    "aac": {"unit": "blocks", "outer": 0.75, "inner": 0.75, "price": null},
+    "sources": [
+      {"name": "Smart Construction", "url": "https://smartconstruction.pk/calculators/block-masonry"},
+      {"name": "Zell", "url": "https://www.zell.pk/guides/building-materials-karachi"}
+    ]
+  },
+  "floors": {
+    "note": "Rs per sq ft laid: low, high, and which source. Neither source is in Karachi. Floors that aren't listed have no price we trust.",
+    "as_of": "November to December 2026",
+    "sources": [
+      {"name": "Islamabad Construction Company", "url": "https://islamabadconstructioncompany.com/flooring-cost-in-islamabad/"},
+      {"name": "Captivating Marbles, Lahore", "url": "https://captivatingmarbles.com/blog/pakistani-marble-price-guide"}
+    ],
+    "prices": {
+      "sunny_white": [300, 540, 0], "sunny_grey": [300, 540, 0], "ziarat_grey": [300, 540, 0], "badal_grey": [300, 540, 0], "tavera": [300, 540, 0],
+      "ziarat_white": [480, 880, 0], "botticina": [480, 880, 0],
+      "verona": [600, 1100, 1], "zebrano": [900, 1650, 1], "indus_gold": [700, 1300, 1], "tropical": [650, 1200, 1], "red_white": [700, 1300, 1],
+      "green_marble": [780, 1450, 1], "black_white": [900, 1700, 1], "black_gold": [1400, 2800, 1], "jet_black": [1100, 2000, 1],
+      "honey_onyx": [2200, 4800, 1], "green_onyx": [2400, 5200, 1], "white_onyx": [2600, 5600, 1],
+      "black_granite": [850, 1600, 1], "nagar_grey": [650, 1200, 1], "nagar_pink": [700, 1300, 1], "red_granite": [780, 1450, 1], "swat_white": [720, 1350, 1],
+      "travertine": [640, 1180, 1], "gadap_stone": [260, 520, 1],
+      "porcelain": [430, 680, 0], "porcelain_grey": [680, 1140, 0], "ceramic": [280, 450, 0],
+      "terrazzo": [250, 500, 0], "chips_green": [250, 500, 0], "chips_red": [250, 500, 0],
+      "wood": [480, 870, 0], "walnut": [480, 870, 0], "grey_wood": [480, 870, 0], "herringbone": [480, 870, 0], "chevron": [480, 870, 0],
+      "parquet": [750, 1600, 0], "laminate": [330, 580, 0], "vinyl": [240, 470, 0]
+    }
+  }
+}

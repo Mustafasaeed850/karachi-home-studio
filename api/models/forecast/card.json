@@ -1,0 +1,1 @@
+{"version": 1, "trained": "2026-12-24", "run": "89ec576f1e7d4bb4a6b7473f41cbf6d5", "until": "2026-11", "tested_months": 88, "wrong": {"No change": [0.0503, 0.1062, 0.2456], "Long trend": [0.0321, 0.0643, 0.1329], "Seasonal ARIMA": [0.0304, 0.0624, 0.137], "Fading trend": [0.0308, 0.0693, 0.1668], "Gradient boosting": [0.0333, 0.0762, 0.1692], "Average": [0.029, 0.0593, 0.141]}}
