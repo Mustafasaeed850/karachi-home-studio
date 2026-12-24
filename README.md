@@ -20,7 +20,7 @@ Everything runs on your own computer. No photo, message or design leaves it.
 > The costs are concept estimates and the plans are not structural designs. Read [the limits](#limits) before you rely on a number.
 
 | Walk through the rooms | The same house after sunset |
-|---|---|
+|:---:|:---:|
 | ![The lounge with a marble floor and a glass staircase](docs/inside.jpg) | ![The house at night with its lamps on](docs/evening.jpg) |
 | **Change it in English or Roman Urdu** | **See how good the AI is** |
 | ![The chat turned the kitchen walls blue](docs/chat.jpg) | ![The results of the photo model](docs/models.jpg) |
