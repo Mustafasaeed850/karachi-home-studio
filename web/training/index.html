@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <title>Training pictures</title>
+  <body style="font: 16px system-ui; margin: 40px">
+    <h1>Training pictures for the photo reader</h1>
+    <p id="state">Starting…</p>
+    <p id="last"></p>
+    <script type="module">
+      // Several workers share the numbers from `from` to `to`, such as index.html?from=0&to=750
+      const ask = new URLSearchParams(location.search)
+      const [from, to, many] = [Number(ask.get('from') ?? 0), Number(ask.get('to') ?? 750), Number(ask.get('workers') ?? 2)]
+      const start = performance.now()
+      const done = Array(many).fill(0)
+      for (let i = 0; i < many; i++) {
+        const [a, b] = [i, i + 1].map((k) => Math.round(from + ((to - from) * k) / many))
+        const worker = new Worker(new URL('./shots.js', import.meta.url), { type: 'module' })
+        worker.onmessage = ({ data }) => {
+          done[i] = data.done - a
+          const houses = done.reduce((x, y) => x + y)
+          state.textContent = `${houses} of ${to - from} houses in ${Math.round((performance.now() - start) / 1000)} seconds`
+          last.innerHTML = [0, 1, 2, 3].map((view) => `<img src="/renders/${data.done - 1}-${view}.jpg" width="250" />`).join(' ')
+        }
+        worker.onerror = (e) => { state.textContent = `Stopped: ${e.message}` }
+        worker.postMessage({ from: a, to: b })
+      }
+    </script>
+  </body>
+</html>
